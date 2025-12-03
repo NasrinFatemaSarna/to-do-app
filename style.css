@@ -65,20 +65,12 @@ body {
     opacity: 0.9;
 }
 
-.todo-list h2,
-.complete-list h2 {
-    margin-bottom: 10px;
-    font-size: 1.1rem;
-}
-
 ul {
     list-style: none;
 }
 
+/* COMMON ITEM STYLE */
 .item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     padding: 8px 10px;
     margin-bottom: 6px;
     background: #020617;
@@ -87,8 +79,18 @@ ul {
     font-size: 0.95rem;
 }
 
-.item label {
-    margin-left: 8px;
+/* INCOMPLETE: checkbox + text side by side */
+.todo-list .item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* COMPLETED: text left, delete button right */
+.complete-list .item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 button.delete {
